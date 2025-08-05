@@ -1,0 +1,200 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+/*CSS variables*/
+:root{
+    --navbar-height : 59px;
+}
+#navbar{
+    display:flex;
+    align-items: center;
+    position: relative;
+    height: 60px;
+  
+}
+#logo{
+margin: 10px  34px;
+height: 20px;
+
+}
+
+
+#logo img{
+height: 100px; 
+margin: 3px 5px;
+background-size: cover;
+border-radius: 50%;
+width: 100px;
+margin-bottom: 40px;
+
+}
+#navbar .navbarlinks {
+    display: flex;
+}
+
+
+
+#navbar .navbarlinks li{
+    list-style: none;
+    font-size: 1.5rem;
+}
+#navbar .navbarlinks li a{
+    display: block;
+    padding: 3px 22px;
+    border-radius: 20px;
+     text-decoration: none;
+     color: white;
+    font-size: 2rem;
+}  
+#navbar .navbarlinks li a:hover{
+    background-color: white;
+    color: black;
+}
+#home{
+    display :flex;
+    flex-direction: column;
+    padding: 3px 200px;
+    justify-content: center;
+    align-items: center;
+    height: 450px;
+
+}
+
+#home::before{
+      content: "";
+    background : url(https://png.pngtree.com/background/20210710/original/pngtree-black-meat-western-food-banner-background-picture-image_1013905.jpg);
+    position: absolute;
+    height:100% ;
+    background-size: cover;
+    width : 100% ;
+    z-index: -1;
+    
+}
+.h-primary{
+    font-size: 3.8rem;
+    padding: 12px;
+}
+.h-secondry{
+    font-size: 2rem;
+    padding: 12px;
+}
+#home h1{
+    color: white;
+    text-align: center;
+}
+
+#home p{
+    color: white;
+    text-align: center;
+    font-size: 2rem;
+}
+.btn{
+    padding: 6px 20px;
+    border: 2px solid  white;
+    background-color: brown;
+    color: white;
+    font-size: 1.5rem;
+    border-radius: 10px;
+}
+
+.servicescontainer h1{
+    margin-top: 50px;
+}
+.servicescontainer #services{
+    margin: 34px;
+    display: flex;
+}
+.centre {
+    text-align: center;
+}
+#services .box{
+     border: 2px solid brown;
+     margin-top: 3px;
+     margin-left: 6px;
+     margin-right: 6px;
+     padding: 20px;
+     border-radius: 20px;
+     background-color: rgb(233, 245, 245);
+}
+#services .box img{
+height: 160px;
+display: block;
+margin: auto;
+} 
+#client-section{
+    height: 344px;
+    position: relative;
+
+}
+ #client-section::before{
+    content: "";
+    position: absolute;
+    z-index: -1;
+    background: url(https://png.pngtree.com/background/20210710/original/pngtree-black-meat-western-food-banner-background-picture-image_1013905.jpg);
+    opacity: 0.4;
+    height: 100%;
+    width: 100%;
+}
+#client{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 38px;
+
+
+}
+
+#client img {
+    height :  120px ;
+}
+#contact-section{
+    position:relative;
+    height: 600px;
+
+}
+#contact-section::before{
+   content: "";
+    position: absolute;
+    background: url(https://sf-static.sixflags.com/wp-content/uploads/2020/08/contact-us-landing.jpg);
+    opacity: 0.5;
+    z-index: -1;
+height: 100%;
+width: 100%;
+background-size: cover;
+
+}
+
+.footer{
+    background-color: black;
+    color: white;
+    padding : 9px 20px;
+}
+#contact-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#contact-box input,
+#contact-box textarea{
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 20px;
+}
+#contact-box form {
+    width: 40%;
+}
+#contact-box label{
+    font-size: 1rem;
+}
+
+#contact-box  input{
+    font-size: 1rem;
+}
+#buttonlast{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
